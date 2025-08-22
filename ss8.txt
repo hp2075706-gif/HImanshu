@@ -1,0 +1,13 @@
+<html>
+<head>
+<title> Example of order list.</title>
+</head>
+<body>
+some they are item are:
+<ol type ="1">
+<li>Apple
+<li>bannan
+<li>pineapple
+</ol>
+<body>
+</html>
